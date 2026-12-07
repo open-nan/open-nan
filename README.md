@@ -3,13 +3,7 @@
 这是我的博客地址: [epxort-nan.work](epxort-nan.work)  
 希望你在这里能找到属于你自己的灵感!  
 
-<p align="center">
-  <img
-    src="https://pixel-profile.vercel.app/api/github-stats?username=open-nan&theme=road_trip&pixelate_avatar=false"
-    alt="GitHub Stats"
-    width="600"
-  />
-</p>
+![GitHub Stats](https://pixel-profile.vercel.app/api/github-stats?username=open-nan&theme=crt&pixelate_avatar=true&screen_effect=false&dithering=true&include_all_commits=true)
 
 <!-- [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats) -->
 
